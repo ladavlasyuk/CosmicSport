@@ -15,8 +15,8 @@ android {
         applicationId = "com.CraterMakerGames.CosmicAdventure"
         minSdk = 26
         targetSdk = 37
-        versionCode = 25
-        versionName = "2.5"
+        versionCode = 30
+        versionName = "3.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
